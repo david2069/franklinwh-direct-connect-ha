@@ -18,13 +18,28 @@ Assistant over MQTT. This integration is its installer:
 If the bridge app is already running, Home Assistant shows it under **Discovered** and the
 same steps start from there.
 
+## Install
+
+[![Open in HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=david2069&repository=franklinwh-direct-connect-ha&category=integration)
+
+1. In HACS, search for **FranklinWH Direct Connect** and select **Download**. Until it is
+   listed, add it first: HACS → **⋮ → Custom repositories**, enter
+   `https://github.com/david2069/franklinwh-direct-connect-ha`, type **Integration**.
+2. Restart Home Assistant.
+3. **Settings → Devices & services → Add integration → FranklinWH Direct Connect**, and follow
+   the steps.
+
+Step by step, with pictures:
+[Installing → From the Home Assistant Marketplace](https://david2069.github.io/franklinwh-direct-connect-bridge/guide/installing/#from-the-home-assistant-marketplace).
+
 ## Requirements
 
 - **Home Assistant OS or Supervised.** The bridge runs as a Home Assistant app, and only these
   installations have apps. On Home Assistant Container or Core, run the bridge yourself:
   see [Installing](https://david2069.github.io/franklinwh-direct-connect-bridge/guide/installing/)
   (Docker or Python), then add it to Home Assistant over MQTT.
-- Home Assistant 2026.11 or later.
+- Home Assistant 2026.11 or later. Tested on 2026.12.0 (Home Assistant OS, aarch64).
+- Bridge app 0.5.88 or later: earlier versions don't announce themselves.
 
 ## Issues
 
