@@ -44,3 +44,7 @@ Step by step, with pictures:
 
 Problems with setup: [this repository's issues](https://github.com/david2069/franklinwh-direct-connect-ha/issues).
 Problems with the bridge itself: [the bridge's issues](https://github.com/david2069/franklinwh-direct-connect-bridge/issues).
+
+## License
+
+MIT: see [LICENSE](LICENSE). Use of this software is also subject to the [Additional terms](ADDITIONAL-TERMS.md): it is unofficial and not affiliated with FranklinWH, keep your system compliant with the settings made through the FranklinWH app and FleetView, and use it at your own risk.
