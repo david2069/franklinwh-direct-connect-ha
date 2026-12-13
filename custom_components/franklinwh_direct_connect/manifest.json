@@ -1,0 +1,17 @@
+{
+  "domain": "franklinwh_direct_connect",
+  "name": "FranklinWH Direct Connect",
+  "after_dependencies": [
+    "hassio"
+  ],
+  "codeowners": [
+    "@david2069"
+  ],
+  "config_flow": true,
+  "documentation": "https://github.com/david2069/franklinwh-direct-connect-ha",
+  "integration_type": "service",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/david2069/franklinwh-direct-connect-ha/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}

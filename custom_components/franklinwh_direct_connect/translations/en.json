@@ -1,0 +1,52 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Install the FranklinWH Direct Connect Bridge",
+        "description": "The bridge runs as an app in Home Assistant, and it isn't installed yet. Installing adds the bridge's app repository (github.com/david2069/franklinwh-direct-connect-bridge), installs the app (65 MB) and starts it.",
+        "menu_options": {
+          "install": "Install the app"
+        }
+      },
+      "hassio_confirm": {
+        "title": "FranklinWH Direct Connect Bridge",
+        "description": "The FranklinWH Direct Connect Bridge app is running. Set up the integration for it?"
+      },
+      "gateway": {
+        "title": "Your aGates",
+        "description": "The bridge scanned {subnet}: {found} aGate(s) not yet added, {already} already in the bridge.",
+        "data": {
+          "agates": "aGates found",
+          "then": "Then"
+        }
+      },
+      "address": {
+        "title": "The aGate's address",
+        "data": {
+          "host": "Address",
+          "port": "Port"
+        }
+      },
+      "mqtt": {
+        "title": "Home Assistant entities",
+        "description": "Your aGate's entities in Home Assistant need an MQTT broker, and none is installed. The bridge works without one: you see your aGate in the bridge, with no entities in Home Assistant.",
+        "menu_options": {
+          "mqtt_install": "Install the Mosquitto broker app too",
+          "gateway": "Skip: no Home Assistant entities"
+        }
+      }
+    },
+    "progress": {
+      "install": "Adding the repository, installing and starting the app. This takes a few minutes.",
+      "mqtt": "Installing and starting the Mosquitto broker app."
+    },
+    "abort": {
+      "not_hassio": "The bridge app needs Home Assistant OS or Supervised. On other installations, run the bridge yourself: github.com/david2069/franklinwh-direct-connect-bridge, Installing.",
+      "install_failed": "The app wasn't installed: {error}",
+      "already_configured": "Already set up.",
+      "no_announcement": "The app is installed but hasn't announced itself. Start it, or update it to a version that announces itself.",
+      "app_gone": "The FranklinWH Direct Connect Bridge app that announced itself isn't installed any more.",
+      "bridge_unreachable": "The FranklinWH Direct Connect Bridge isn't answering. Check that its app is running, then try again."
+    }
+  }
+}
