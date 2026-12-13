@@ -48,3 +48,7 @@ Problems with the bridge itself: [the bridge's issues](https://github.com/david2
 ## License
 
 MIT: see [LICENSE](LICENSE). Use of this software is also subject to the [Additional terms](ADDITIONAL-TERMS.md): it is unofficial and not affiliated with FranklinWH, keep your system compliant with the settings made through the FranklinWH app and FleetView, and use it at your own risk.
+
+## Reporting a problem
+
+On the integration's page, **⋮ → Download diagnostics** gives a file to attach to an issue: the setup result with the bridge's token, certificate and every address removed, and the bridge's own Support info (models, firmware, how each aGate was found; never serials).
