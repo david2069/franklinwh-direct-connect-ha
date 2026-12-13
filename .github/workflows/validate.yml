@@ -26,8 +26,6 @@ jobs:
       - uses: hacs/action@main
         with:
           category: integration
-          # brands: the icons ship in the integration's brand/ folder (Home Assistant 2026.3+)
-          ignore: brands
 
   tests:
     runs-on: ubuntu-latest
