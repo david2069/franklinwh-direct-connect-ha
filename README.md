@@ -20,11 +20,10 @@ same steps start from there.
 
 ## Install
 
-[![Open in HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=david2069&repository=franklinwh-direct-connect-ha&category=integration)
-
-1. In HACS, search for **FranklinWH Direct Connect** and select **Download**. Until it is
-   listed, add it first: HACS → **⋮ → Custom repositories**, enter
-   `https://github.com/david2069/franklinwh-direct-connect-ha`, type **Integration**.
+1. **Settings → Marketplace**, find **FranklinWH Direct Connect** and install it. Until the
+   Marketplace lists it, use **Add from link** with
+   `https://github.com/david2069/franklinwh-direct-connect-ha` (the Marketplace asks you to
+   connect GitHub first).
 2. Restart Home Assistant.
 3. **Settings → Devices & services → Add integration → FranklinWH Direct Connect**, and follow
    the steps.
