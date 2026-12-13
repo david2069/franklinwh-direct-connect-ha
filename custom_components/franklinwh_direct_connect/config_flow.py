@@ -221,8 +221,11 @@ class CompanionFlow(ConfigFlow, domain=DOMAIN):
             added = []
             for i in user_input.get("agates", []):
                 c = self._found[int(i)]
+                # found_by (bridge #1189): how it was found, for the bridge's log and
+                # Support info. Older bridges ignore it.
                 await api.call("POST", "/api/gateways", {"label": f"aGate {(c.get('serial') or '')[-4:]}",
-                                                         "host": c["host"], "port": c["port"]})
+                                                         "host": c["host"], "port": c["port"],
+                                                         "found_by": "scan"})
                 added.append(f"{c['host']}:{c['port']}")
             return self._finish(f"added {len(added)} aGate(s): {', '.join(added)}")
         if then == "address":
@@ -238,7 +241,8 @@ class CompanionFlow(ConfigFlow, domain=DOMAIN):
                 {vol.Required("host"): str, vol.Required("port", default=9000): int}))
         api = BridgeAPI(self.hass, self._cfg)
         await api.call("POST", "/api/gateways", {"label": "aGate", "host": user_input["host"],
-                                                 "port": user_input["port"]})
+                                                 "port": user_input["port"],
+                                                 "found_by": "address"})
         return self._finish(f"added the aGate at {user_input['host']}:{user_input['port']}")
 
     def _finish(self, what: str) -> ConfigFlowResult:

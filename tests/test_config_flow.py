@@ -164,6 +164,7 @@ async def test_add_the_ticked_aGates(hass, gateway_form, bridge):
     assert [(g["host"], g["port"]) for g in bridge.posted] == [("192.0.2.10", 9000),
                                                                ("192.0.2.11", 9000)]
     assert r["data"]["bridge"] == CFG_ON and r["data"]["app"] == SLUG
+    assert {g["found_by"] for g in bridge.posted} == {"scan"}           # bridge #1189
 
 
 async def test_add_only_the_one_ticked(hass, gateway_form, bridge):
@@ -191,6 +192,7 @@ async def test_enter_an_address(hass, gateway_form, bridge):
     r = await _step(hass, r, {"host": "192.0.2.50", "port": 9000})
     assert r["type"] == FlowResultType.CREATE_ENTRY
     assert bridge.posted[-1]["host"] == "192.0.2.50"
+    assert bridge.posted[-1]["found_by"] == "address"                   # bridge #1189
 
 
 async def test_later_adds_nothing(hass, gateway_form, bridge):
